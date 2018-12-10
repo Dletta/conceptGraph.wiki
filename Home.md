@@ -16,3 +16,6 @@ Axiom:
 Query:
 [Company:'?']
 Which should return a list of company names via gun.get('company').map().once(cb).
+
+Record:
+[Person:Jake]-(worksFor)-[Company]-(selectedIn)-[Drop Down:idOfCompanyDropDown] //? still WIP
