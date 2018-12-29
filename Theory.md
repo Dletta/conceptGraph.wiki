@@ -10,3 +10,18 @@ Some Notes and excerpts.
 
  Concepts are discrete units. Combination of concepts are not diffuse mixtures, but ordered structures. Only discreet relationships are recorded and concepts. Continuous forms must be approximated by patterns of discrete units. 
 
+## Inference
+ We are at level one right now, with our inference system.
+
+ Level zero simply translate an input sentence into a conceptual graph parentheses open initial world faces, but performs no inference. 
+
+Level one does plausible inferences by joining schemata and prototypes that fill in the missing details
+
+ Level two checks constrains by testing the graphs against the laws. Any join that causes a contradiction must be undone, as in the truth maintenance systems. 
+
+ Level III joins more  schemata to add further background information. 
+
+ Level four checks further constraints. 
+
+ Each succeeding odd level joins more schemata, and each even level checks the laws to enforce constraints.
+
