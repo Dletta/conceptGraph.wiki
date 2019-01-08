@@ -25,3 +25,35 @@ Level one does plausible inferences by joining schemata and prototypes that fill
 
  Each succeeding odd level joins more schemata, and each even level checks the laws to enforce constraints.
 
+
+## Implementation
+
+If-Then Rules
+
+Hypothesis 
+
+Graph - needs to be fully covered by a join to be true
+
+Conclusion
+
+Graph Parts that are added to the graph to be joined. (Need to make sure join is done on the graphs not only the Join List information... (Or add to join list?))
+
+'Or' Rule is implemented as a If-Then Rule with for each possible
+
+Hypothesis
+
+Graph1
+
+Conclusion
+
+Graph that you need applied
+
+'And' Rule is implemented by adding options into the hypothesis
+
+Hypothesis
+
+Graph1 Graph2 Graph3 
+
+Conclusion
+
+Graph
